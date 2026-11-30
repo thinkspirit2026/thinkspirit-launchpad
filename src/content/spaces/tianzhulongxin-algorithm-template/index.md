@@ -1,13 +1,14 @@
 ---
 title: "ALGORITHM PROBLEM TEMPLATE"
-author: "tianzhulongxin"
-tagline: "帮算法竞赛选手搭建一个属于自己的模板平台"
-stage: idea
-tags: [Node.js, TypeScript]
+author: "26计科林明睿"
+tagline: "把自己默写过的 C++ 模板，做成能搜能复制的在线库"
+stage: shipped
+tags: [Node.js, TypeScript, NestJS, SQLite]
 accent: blue
-updated: "2026-09-30"
+updated: "2026-11-30"
+demo: http://47.93.131.189:3000
+repo: https://github.com/tianzhulongxin/algo-templates
 example: false
-cover: ./wireframe.png
 ---
 
 ## 我想解决什么问题
@@ -18,33 +19,27 @@ cover: ./wireframe.png
 
 - 一个简洁的 UI 界面
 - 新增一个模板记录，标题不能为空
-- 能够删减、合并模板记录
+- 能够删减模板记录
 - 暂不做：多人使用
 
 ## 一条完整的使用路径
 
 1. 用户打开页面 → 前端请求模板列表 → 页面渲染成卡片。
 2. 用户输入标题和内容 → 点保存 → 前端校验标题非空 → 提交给后端 → 后端存库 → 页面把新记录插到列表顶部。
-3. 删除 / 合并：勾选记录 → 调用对应接口 → 后端处理 → 页面更新列表。
+3. 删除：勾选记录 → 调用对应接口 → 后端处理 → 页面更新列表。
 
 （接口名和数据格式还没定，见下节。）
 
 ## 技术与数据
 
-- 前端：待决定。
-- 后端：Node.js，框架待决定。
-- 数据库：待决定。
-- 核心字段：待决定（暂定 id、title、content、created_at）。
-
-## 草图
-
-![首页草图](./wireframe.png)
+- 前端：html,css,javascript。
+- 后端：Node.js，nest.js。
+- 数据库：SQLite。
+- 核心字段：（ id、title、content、tags、category、description、createAT、source）。
 
 ## 下一步与想问的问题
 
-- [ ] 确定开发需要的技术与数据
-- [ ] 确定首版范围。
-- [ ] 画出主要页面。
-- [ ] 跑通一个 API。
-
-我希望大家帮我看看：我是新手，前面有些是AI做的，后续我应该学习哪些技术
+- [ ] 加入自己默写过的 ACM 模板（并查集、Dijkstra、线段树等）
+- [ ] 代码语法高亮
+## 一点小总结
+- 网站已经通过阿里云服务器部署完成，大家可以去网站上看看，比较简洁，这网站是我让DeepSeek给我一个从0开始构建网站方案我自己手敲出来的，代码都是DeepSeek给出来的，我没有直接复制，我学的太少了，真让我做真有点做不出来，我只学了Javascript和Tyepscript，html也在里面有顺便学了一点,CSS我一点都不会。网站的数据是可持久化的，这也是我和DeepSeek改来改去的一点结果吧。我可能是进不了开发组了，这也算是对这段时间的一点结尾吧。这个网站我可能以后还要继续进行优化改良，打算长久使用。
