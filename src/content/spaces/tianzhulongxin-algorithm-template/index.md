@@ -6,7 +6,6 @@ stage: shipped
 tags: [Node.js, TypeScript, NestJS, SQLite]
 accent: blue
 updated: "2026-11-30"
-demo: http://47.93.131.189:3000
 repo: https://github.com/tianzhulongxin/algo-templates
 example: false
 ---
@@ -42,4 +41,4 @@ example: false
 - [ ] 加入自己默写过的 ACM 模板（并查集、Dijkstra、线段树等）
 - [ ] 代码语法高亮
 ## 一点小总结
-- 网站已经通过阿里云服务器部署完成，大家可以去网站上看看，比较简洁，这网站是我让DeepSeek给我一个从0开始构建网站方案我自己手敲出来的，代码都是DeepSeek给出来的，我没有直接复制，我只学了Javascript和Tyepscript，html也在里面有顺便学了一点。网站的数据是可持久化的，这也是我和DeepSeek改来改去的一点结果吧。这算是对这段时间的一点结尾吧，这个网站我可能以后还要继续进行优化改良，打算长久使用。
+- 网站已经通过阿里云服务器部署完成，大家可以去网站上看看，比较简洁，这网站是我让DeepSeek给我一个从0开始构建网站方案我自己手敲出来的，代码都是DeepSeek给出来的，我没有直接复制，我只学了Javascript和Tyepscript，html也在里面有顺便学了一点。网站的数据是可持久化的，这也是我和DeepSeek改来改去的一点结果吧。这算是对这段时间的一点结尾吧，这个网站我可能以后还要继续进行优化改良，打算长久使用。服务器目前只开放了 HTTP（IP:3000），没有 HTTPS，所以展厅的 demo 字段留空。站点实际地址是 http://47.93.131.189:3000。
