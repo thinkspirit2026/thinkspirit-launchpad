@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <rect width="800" height="440" fill="#f7f6f3"/>
+  <rect x="92" y="42" width="616" height="356" rx="12" fill="#fff" stroke="#e4e2dc"/>
+  <text x="132" y="84" fill="#777773" font-family="sans-serif" font-size="13" letter-spacing="1.5">WHERE R U</text>
+  <text x="132" y="122" fill="#2f3437" font-family="sans-serif" font-size="25" font-weight="600">课程查询</text>
+  <text x="132" y="166" fill="#555" font-family="sans-serif" font-size="12">学生</text>
+  <rect x="132" y="178" width="536" height="42" rx="5" fill="#fff" stroke="#d9d8d2"/>
+  <text x="148" y="204" fill="#3e4345" font-family="sans-serif" font-size="14">演示学生甲 · 209912340001</text>
+  <rect x="132" y="238" width="164" height="38" rx="5" fill="#fff" stroke="#d9d8d2"/>
+  <rect x="318" y="238" width="164" height="38" rx="5" fill="#fff" stroke="#d9d8d2"/>
+  <rect x="504" y="238" width="164" height="38" rx="5" fill="#fff" stroke="#d9d8d2"/>
+  <text x="148" y="262" fill="#6b6d6d" font-family="sans-serif" font-size="12">第 7 周</text>
+  <text x="334" y="262" fill="#6b6d6d" font-family="sans-serif" font-size="12">周一</text>
+  <text x="520" y="262" fill="#6b6d6d" font-family="sans-serif" font-size="12">第 1 节</text>
+  <rect x="132" y="298" width="536" height="76" rx="6" fill="#f7f9fa" stroke="#e4e7e8"/>
+  <text x="150" y="324" fill="#2f3437" font-family="sans-serif" font-size="15" font-weight="600">模拟高等数学</text>
+  <text x="150" y="348" fill="#666b6e" font-family="sans-serif" font-size="12">演示教学楼 A101 · 演示教师甲</text>
+</svg>
