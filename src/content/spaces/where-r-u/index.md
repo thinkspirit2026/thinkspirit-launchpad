@@ -2,7 +2,7 @@
 title: "Where R U"
 author: "airline233"
 tagline: "WHERE R U？你现在在哪上课！"
-stage: building
+stage: shipped
 tags: [Next.js, TypeScript, Bootstrap, Prisma, SQLite]
 accent: blue
 updated: "2026-12-19"
